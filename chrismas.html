@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Merry Christmas Aki ❤️</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(180deg, #650000, #c00020, #300000);
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* Ánh sáng nền */
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 0, 0, 0.3);
+    filter: blur(100px);
+    top: 20%;
+    left: 35%;
+}
+
+/* Tiêu đề */
+
+h1 {
+    margin-top: 60px;
+    font-size: 55px;
+    color: #fff4c2;
+    text-shadow: 0 0 15px gold, 0 0 30px red;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px gold;
+    }
+    to {
+        text-shadow: 0 0 30px white, 0 0 50px gold;
+    }
+}
+
+/* Lời chúc */
+
+.message {
+    margin-top: 25px;
+    font-size: 23px;
+    line-height: 1.8;
+    animation: appear 3s;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Cây thông */
+
+.tree {
+    font-size: 150px;
+    margin-top: 20px;
+    animation: shake 3s infinite;
+}
+
+@keyframes shake {
+    0%, 100% { transform: rotate(0); }
+    50% { transform: rotate(3deg); }
+}
+
+/* Ông già Noel */
+
+.santa {
+    position: absolute;
+    font-size: 85px;
+    top: 65%;
+    left: -120px;
+    animation: santa 12s linear infinite;
+}
+
+@keyframes santa {
+    from {
+        left: -120px;
+    }
+    to {
+        left: 110%;
+    }
+}
+
+/* Nút */
+
+button {
+    margin-top: 25px;
+    padding: 15px 35px;
+    border: 2px solid gold;
+    border-radius: 30px;
+    background: #ffcc33;
+    color: #850000;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: white;
+    transform: scale(1.1);
+    box-shadow: 0 0 25px gold;
+}
+
+/* Tuyết */
+
+.snow {
+    position: fixed;
+    top: -10px;
+    color: white;
+    pointer-events: none;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+/* Chân trang */
+
+footer {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    color: #ffdf80;
+    font-size: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🎄 Merry Christmas 🎄</h1>
+
+<div class="message">
+
+    <p>Dear Aki ❤️</p>
+
+    <p>
+        Chúc Aki một mùa Giáng Sinh thật vui vẻ! 
+        <br>
+        Mong rằng mọi điều tốt đẹp nhất sẽ đến với Aki.
+        <br>
+        Luôn xinh đẹp, hạnh phúc và nở nụ cười nhé!
+    </p>
+
+    <p>✨ Merry Christmas! ✨</p>
+
+</div>
+
+<!-- Cây thông -->
+
+<div class="tree">
+    🎄
+</div>
+
+<!-- Ông già Noel -->
+
+<div class="santa">
+    🎅🛷
+</div>
+
+<!-- Nút lời chúc -->
+
+<button onclick="showMessage()">
+    Nhận lời chúc đặc biệt ❤️
+</button>
+
+<footer>
+    Made with ❤️ for Aki
+</footer>
+
+<script>
+
+// Tạo tuyết rơi
+
+function createSnow() {
+
+    const snow = document.createElement("div");
+
+    snow.className = "snow";
+
+    snow.innerHTML = "❄";
+
+    snow.style.left = Math.random() * 100 + "vw";
+
+    snow.style.fontSize = Math.random() * 15 + 10 + "px";
+
+    snow.style.opacity = Math.random();
+
+    snow.style.animationDuration = Math.random() * 5 + 5 + "s";
+
+    document.body.appendChild(snow);
+
+    setTimeout(() => {
+        snow.remove();
+    }, 10000);
+}
+
+setInterval(createSnow, 150);
+
+
+// Lời chúc đặc biệt
+
+function showMessage() {
+
+    alert(
+        "🎄 Merry Christmas Aki ❤️\n\n" +
+        "Chúc Aki luôn vui vẻ, hạnh phúc.\n" +
+        "Mong mọi điều ước của Aki đều trở thành hiện thực! ✨"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
